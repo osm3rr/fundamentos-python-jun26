@@ -1,0 +1,17 @@
+Fundamentos de python
+- Variables
+- operadores matematicos
+- Operadores de comparacion
+- operadores booleanos
+- operadores logicos
+- Estructuras de datos
+  - Cadenas de caracteres (strings)
+  - Listas
+  - tuplas
+  - diccionarios
+- Estructuras de control
+ - condicionales
+ - bucles
+ - Funciones
+- Programacion orientada a objetos 
+
